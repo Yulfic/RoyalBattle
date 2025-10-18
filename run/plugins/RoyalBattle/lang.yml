@@ -1,0 +1,31 @@
+# Файл локализации lang.yml
+# Все сообщения плагина настраиваются здесь
+
+no_permission: "§cУ вас нет прав на использование этой команды!"
+only_player: "§cЭта команда может быть использована только игроком!"
+game_already_started: "§cИгра уже запущена!"
+game_started: "§aИгра запущена!"
+game_not_started: "§cИгра не запущена!"
+game_stopped: "§aИгра остановлена!"
+unknown_subcommand: "§cНеизвестная подкоманда! Используйте: /royalbattle <start|stop>"
+usage: "§cИспользование: /royalbattle <start|stop>"
+
+block_break_preparation: "§cНельзя ломать блоки во время подготовки!"
+block_break_not_allowed: "§cЭтот блок нельзя ломать!"
+
+pvp_not_yet: "§cPvP будет доступно через 30 минут после подготовки!"
+
+chestreset_no_items: "§cВ меню нет предметов для заполнения сундуков!"
+chestreset_start: "§aДелю мир на части 100x100 блоков и начинаю обработку..."
+chestreset_stop: "§aПроцесс заполнения сундуков был остановлен."
+chestreset_stopped: "§cЗаполнение сундуков остановлено!"
+chestreset_no_active: "§eНет активного процесса заполнения сундуков."
+chestreset_done: "§aЗаполнение сундуков завершено по всем частям!"
+
+bossbar_preparation: "Подготовка: %time% сек"
+bossbar_nopvp: "До начала PvP: %min%:%sec%"
+bossbar_game: "Игра идёт: %min%:%sec%"
+bossbar_parts: "§aПрогресс обработки частей: §e%percent%% (%done%/%total%)"
+bossbar_parts_done: "§aОбработка завершена! Всего частей: %total%"
+
+# Добавляй свои сообщения ниже по аналогии 

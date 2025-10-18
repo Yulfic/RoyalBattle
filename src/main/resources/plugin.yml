@@ -1,0 +1,30 @@
+name: RoyalBattle
+version: 1.0
+main: com.royalbattle.RoyalBattle
+api-version: 1.13
+description: Плагин для королевской битвы с системой сундуков
+commands:
+  chestmenu:
+    description: Открывает меню сундука
+    usage: /chestmenu
+    permission: royalbattle.chestmenu
+  chestreset:
+    description: Заполняет сундуки в границе мира
+    usage: /chestreset
+    permission: royalbattle.chestreset
+  chestchance:
+    description: Устанавливает процент заполнения сундука
+    usage: /chestchance <процент>
+    permission: royalbattle.chestchance
+  chestvalue:
+    description: Устанавливает минимальную редкость предметов в сундуке
+    usage: /chestvalue <процент>
+    permission: royalbattle.chestvalue
+  royalbattle:
+    description: Основная команда для управления игрой
+    usage: /royalbattle <start|stop>
+    permission: royalbattle.game
+permissions:
+  royalbattle.game:
+    description: Позволяет управлять игрой
+    default: op

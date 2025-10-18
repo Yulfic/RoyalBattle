@@ -1,0 +1,59 @@
+[13:47:17] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[13:47:22] [ServerMain/INFO]: Loaded 7 recipes
+[13:47:23] [Server thread/INFO]: Starting minecraft server version 1.20
+[13:47:23] [Server thread/INFO]: Loading properties
+[13:47:23] [Server thread/INFO]: This server is running Paper version git-Paper-17 (MC: 1.20) (Implementing API version 1.20-R0.1-SNAPSHOT) (Git: c287e92)
+[13:47:23] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[13:47:23] [Server thread/INFO]: Using 4 threads for Netty based IO
+[13:47:24] [Server thread/WARN]: [!] The timings profiler has been enabled but has been scheduled for removal from Paper in the future.
+    We recommend installing the spark profiler as a replacement: https://spark.lucko.me/
+    For more information please visit: https://github.com/PaperMC/Paper/issues/8948
+[13:47:24] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using 1 I/O threads, 1 worker threads, and gen parallelism of 1 threads
+[13:47:24] [Server thread/INFO]: Default game type: SURVIVAL
+[13:47:24] [Server thread/INFO]: Generating keypair
+[13:47:24] [Server thread/INFO]: Starting Minecraft server on *:25565
+[13:47:24] [Server thread/INFO]: Using default channel type
+[13:47:24] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[13:47:24] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[13:47:26] [Server thread/INFO]: [RoyalBattle] Loading server plugin RoyalBattle v1.0
+[13:47:26] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[13:47:26] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[13:47:26] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[13:47:26] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[13:47:26] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[13:47:26] [Server thread/INFO]: Preparing level "world"
+[13:47:26] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[13:47:27] [Server thread/INFO]: Time elapsed: 337 ms
+[13:47:27] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[13:47:27] [Server thread/INFO]: Time elapsed: 77 ms
+[13:47:27] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[13:47:27] [Server thread/INFO]: Time elapsed: 39 ms
+[13:47:27] [Server thread/INFO]: [RoyalBattle] Enabling RoyalBattle v1.0
+[13:47:27] [Server thread/INFO]: [RoyalBattle] RoyalBattle успешно включен!
+[13:47:27] [Server thread/INFO]: Running delayed init tasks
+[13:47:27] [Server thread/INFO]: Done (4.205s)! For help, type "help"
+[13:47:27] [Server thread/INFO]: Timings Reset
+[13:47:28] [User Authenticator #0/INFO]: UUID of player Yulfic is f4783e01-13b7-3e9d-90ce-cb920131a5ac
+[13:47:34] [Server thread/INFO]: Yulfic joined the game
+[13:47:34] [Server thread/INFO]: Yulfic[/127.0.0.1:55406] logged in with entity id 1 at ([world]109.68677517447027, 64.0, 107.57649464260886)
+[13:47:34] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 6329ms or 126 ticks behind
+[13:48:13] [User Authenticator #0/INFO]: UUID of player dsdsdsd is 70205736-c878-3718-aff4-a6a9573b5017
+[13:48:13] [Server thread/INFO]: dsdsdsd joined the game
+[13:48:13] [Server thread/INFO]: dsdsdsd[/26.57.154.255:60934] logged in with entity id 129 at ([world]109.14523315192234, 64.0, 91.29546876193052)
+[13:49:05] [Server thread/INFO]: Yulfic issued server command: /gamemode adventure
+[13:49:06] [Server thread/INFO]: [Yulfic: Set own game mode to Adventure Mode]
+[13:49:14] [Server thread/INFO]: Yulfic issued server command: /gamemode survival @a
+[13:49:14] [Server thread/INFO]: [Yulfic: Set own game mode to Survival Mode]
+[13:49:14] [Server thread/INFO]: [Yulfic: Set dsdsdsd's game mode to Survival Mode]
+[13:49:32] [Server thread/INFO]: Yulfic issued server command: /royalbattle start
+[13:49:34] [Server thread/INFO]: Yulfic issued server command: /gamemode creative
+[13:49:34] [Server thread/INFO]: [Yulfic: Set own game mode to Creative Mode]
+[13:49:42] [Server thread/INFO]: [RoyalBattle] [RoyalBattle] Блок по координатам world, 109, 66, 104 заменён на воздух.
+[13:49:42] [Server thread/INFO]: [RoyalBattle] [RoyalBattle] Блок по координатам world, 101, 64, 101 заменён на воздух.
+[13:49:42] [Server thread/INFO]: [RoyalBattle] [RoyalBattle] Блок по координатам world, 102, 64, 102 заменён на воздух.
+[13:49:42] [Server thread/INFO]: [RoyalBattle] [RoyalBattle] Блок по координатам world_nether, 50, 70, 50 заменён на воздух.
+[13:49:42] [Server thread/INFO]: Yulfic issued server command: /gamemode survival
+[13:49:42] [Server thread/INFO]: [Yulfic: Set own game mode to Survival Mode]
+[13:50:26] [Server thread/INFO]: Yulfic issued server command: /worldborder set 100
+[13:50:26] [Server thread/INFO]: [Yulfic: Set the world border to 100.0 block(s) wide]
+[13:51:10] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5468ms or 109 ticks behind

@@ -1,0 +1,426 @@
+items:
+  '1':
+    '0':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: CHEST
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"extra":[{"text":"CHEST     "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 50i
+          blockMaterial: CHEST
+    '1':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: SAND
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          PublicBukkitValues:
+            royalbattle:rarity: 5i
+    '2':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: BIRCH_BUTTON
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"text":"BIRCH_BUTTON   "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 40i
+    '3':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: CHEST
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          PublicBukkitValues:
+            royalbattle:rarity: 4i
+          blockMaterial: CHEST
+    '4':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: AXOLOTL_BUCKET
+        meta:
+          ==: ItemMeta
+          meta-type: AXOLOTL_BUCKET
+          display-name: '{"extra":[{"text":"AXOLOTL_BUCKET   "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 40i
+    '5':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: LEATHER_HELMET
+        meta:
+          ==: ItemMeta
+          meta-type: COLORABLE_ARMOR
+          display-name: '{"extra":[{"text":"LEATHER_HELMET  "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 30i
+    '6':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: FEATHER
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"text":"FEATHER  "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 24i
+    '7':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: MILK_BUCKET
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"text":"MILK_BUCKET             "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 100i
+    '8':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: CHEST
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"extra":[{"text":"CHEST     "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 50i
+          blockMaterial: CHEST
+    '9':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: SAND
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          PublicBukkitValues:
+            royalbattle:rarity: 50i
+    '10':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: FEATHER
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"text":"FEATHER  "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 31i
+    '11':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: AXOLOTL_BUCKET
+        meta:
+          ==: ItemMeta
+          meta-type: AXOLOTL_BUCKET
+          display-name: '{"extra":[{"text":"AXOLOTL_BUCKET   "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 40i
+    '14':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: MAGMA_BLOCK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"text":"MAGMA_BLOCK                 "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 100i
+    '21':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: FEATHER
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"text":"FEATHER  "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 31i
+    '22':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: MILK_BUCKET
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"text":"MILK_BUCKET              "},{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"["},{"italic":false,"color":"dark_red","text":"98%"},{"italic":false,"color":"gray","text":"]"}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 98i
+    '29':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: CYAN_WOOL
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"text":"CYAN_WOOL                        "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 77i
+    '32':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: LEATHER_HELMET
+        meta:
+          ==: ItemMeta
+          meta-type: COLORABLE_ARMOR
+          display-name: '{"extra":[{"text":"LEATHER_HELMET  "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 30i
+    '33':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: IRON_HOE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"text":"IRON_HOE  "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 32i
+    '50':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: SAND
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"text":"SAND "},{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"["},{"italic":false,"color":"gray","text":"0%"},{"italic":false,"color":"gray","text":"]"}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 0i
+  '0':
+    '0':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: CHEST
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"extra":[{"text":"CHEST     "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 50i
+          blockMaterial: CHEST
+    '1':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: SAND
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          PublicBukkitValues:
+            royalbattle:rarity: 5i
+    '2':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: BIRCH_BUTTON
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"text":"BIRCH_BUTTON   "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 40i
+    '3':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: CHEST
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          PublicBukkitValues:
+            royalbattle:rarity: 4i
+          blockMaterial: CHEST
+    '4':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: AXOLOTL_BUCKET
+        meta:
+          ==: ItemMeta
+          meta-type: AXOLOTL_BUCKET
+          display-name: '{"extra":[{"text":"AXOLOTL_BUCKET   "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 40i
+    '5':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: LEATHER_HELMET
+        meta:
+          ==: ItemMeta
+          meta-type: COLORABLE_ARMOR
+          display-name: '{"extra":[{"text":"LEATHER_HELMET  "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 30i
+    '6':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: FEATHER
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"text":"FEATHER  "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 24i
+    '7':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: MILK_BUCKET
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"text":"MILK_BUCKET             "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 100i
+    '8':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: CHEST
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: TILE_ENTITY
+          display-name: '{"extra":[{"text":"CHEST     "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 50i
+          blockMaterial: CHEST
+    '9':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: SAND
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          PublicBukkitValues:
+            royalbattle:rarity: 50i
+    '10':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: FEATHER
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"text":"FEATHER  "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 31i
+    '11':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: AXOLOTL_BUCKET
+        meta:
+          ==: ItemMeta
+          meta-type: AXOLOTL_BUCKET
+          display-name: '{"extra":[{"text":"AXOLOTL_BUCKET   "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 40i
+    '14':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: MAGMA_BLOCK
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"text":"MAGMA_BLOCK                 "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 100i
+    '21':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: FEATHER
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"text":"FEATHER  "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 31i
+    '22':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: MILK_BUCKET
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"text":"MILK_BUCKET              "},{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"["},{"italic":false,"color":"dark_red","text":"98%"},{"italic":false,"color":"gray","text":"]"}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 98i
+    '29':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: CYAN_WOOL
+        amount: 64
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"text":"CYAN_WOOL                        "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 77i
+    '32':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: LEATHER_HELMET
+        meta:
+          ==: ItemMeta
+          meta-type: COLORABLE_ARMOR
+          display-name: '{"extra":[{"text":"LEATHER_HELMET   "},{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"["},{"italic":false,"color":"dark_red","text":"100%"},{"italic":false,"color":"gray","text":"]"}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 100i
+    '33':
+      item:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3463
+        type: IRON_HOE
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"text":"IRON_HOE  "}],"text":""}'
+          PublicBukkitValues:
+            royalbattle:rarity: 32i

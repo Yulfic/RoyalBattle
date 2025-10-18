@@ -1,0 +1,77 @@
+# Файл локализации lang.yml
+# Все сообщения плагина настраиваются здесь
+
+no_permission: "§cУ вас нет прав на использование этой команды!"
+only_player: "§cЭта команда может быть использована только игроком!"
+game_already_started: "§cИгра уже запущена!"
+game_started: "§aИгра запущена!"
+game_not_started: "§cИгра не запущена!"
+game_stopped: "§aИгра остановлена!"
+unknown_subcommand: "§cНеизвестная подкоманда! Используйте: /royalbattle <start|stop>"
+usage: "§cИспользование: /royalbattle <start|stop>"
+
+no_permission_start: "§cУ вас нет прав на запуск игры!"
+no_permission_stop: "§cУ вас нет прав на остановку игры!"
+no_permission_reload: "§cУ вас нет прав на перезагрузку плагина!"
+no_permission_list: "§cУ вас нет прав на просмотр участников!"
+
+participants_list_header: "§eУчастники игры:"
+participants_list_entry: " - %name% [%status%]"
+participants_list_status_alive: "§aжив"
+participants_list_status_dead: "§cмертв"
+participants_list_status_online: "§aонлайн"
+participants_list_status_offline: "§7оффлайн"
+participants_list_empty: "§cНет участников!"
+
+block_break_preparation: "§cНельзя ломать блоки во время подготовки!"
+block_break_not_allowed: "§cЭтот блок нельзя ломать!"
+
+pvp_not_yet: "§cPvP будет доступно через 30 минут после подготовки!"
+
+chestreset_no_items: "§cВ меню нет предметов для заполнения сундуков!"
+chestreset_start: "§aДелю мир на части 100x100 блоков и начинаю обработку..."
+chestreset_stop: "§aПроцесс заполнения сундуков был остановлен."
+chestreset_stopped: "§cЗаполнение сундуков остановлено!"
+chestreset_no_active: "§eНет активного процесса заполнения сундуков."
+chestreset_done: "§aЗаполнение сундуков завершено по всем частям!"
+chestreset_error: "§cПроизошла ошибка при выполнении команды!"
+chestreset_fill_done: "§aЗаполнение сундуков завершено! Заполнено %filled% из %total% сундуков."
+chestreset_search_error: "§cОшибка при поиске сундуков!"
+chestreset_fill_error: "§cПроизошла ошибка при заполнении сундуков!"
+
+# ChestValue/ChestChance
+chest_value_usage: "§cИспользование: /chestvalue <процент>"
+chest_value_percent: "§aМинимальная редкость предметов в сундуке установлена на %percentage%%"
+chest_value_error: "§cПроцент должен быть от 0 до 100!"
+chest_value_look: "§cВы должны смотреть на сундук!"
+chest_value_number: "§cВведите корректное число!"
+chest_value_save_error: "§cПроизошла ошибка при сохранении настроек!"
+
+chest_chance_usage: "§cИспользование: /chestchance <процент>"
+chest_chance_percent: "§aПроцент заполнения сундука установлен на %percentage%%"
+chest_chance_error: "§cПроцент должен быть от 0 до 100!"
+chest_chance_look: "§cВы должны смотреть на сундук!"
+chest_chance_number: "§cВведите корректное число!"
+chest_chance_save_error: "§cПроизошла ошибка при сохранении настроек!"
+
+chest_menu_first_page: "§cВы уже на первой странице!"
+
+# Totem/Immortality
+immortality_ended: "§cВаше бессмертие закончилось!"
+immortality_activated: "§aВы активировали бессмертие на 30 секунд!"
+totem_used: "§aВы использовали Тотем Бессмертия и получили одно сердечко!"
+player_spectator: "§cВы погибли и перешли в режим наблюдателя!"
+
+# Победитель
+winner: "§aПобедитель: %winner%"
+no_winner: "§cНет победителя!"
+
+bossbar_preparation: "Подготовка: %time% сек"
+bossbar_nopvp: "До начала PvP: %min%:%sec%"
+bossbar_game: "Игра идёт: %min%:%sec%"
+bossbar_parts: "§aПрогресс обработки частей: §e%percent%% (%done%/%total%)"
+bossbar_parts_done: "§aОбработка завершена! Всего частей: %total%"
+
+plugin_reload: "§aПлагин и сообщения успешно перезагружены!"
+
+# Добавляй свои сообщения ниже по аналогии 

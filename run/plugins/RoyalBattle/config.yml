@@ -1,0 +1,50 @@
+chests:
+  # Процент заполненности сундуков по умолчанию (от 20 до 80)
+  default-fill-percentage:
+    min: 20
+    max: 80
+  
+  # Процент от размера границы мира от центра, после которого будут сравниться более ценные предметы
+  valuable-items-border-percentage: 70
+  
+  # Шанс исключения для появления ценных предметов в центре (в процентах)
+  valuable-items-center-chance: 5
+
+game:
+  # Состояние игры (true - игра активна, false - игра неактивна)
+  is-active: false
+  
+  # Таймеры (в секундах)
+  timers:
+    preparation: 10 # Время подготовки (сек)
+    no-pvp: 60 # Время до PvP (сек), по умолчанию 30 минут
+    game: 0 # Время игры после PvP (0 = бесконечно)
+  # Координаты блоков, которые нужно удалить после подготовки (формат: <мир>,<x>,<y>,<z>)
+  blocks-to-remove:
+  - world,109,66,104
+  - world,101,64,101
+  - world,102,64,102
+  - world_nether,50,70,50
+  active: true
+  preparation: true
+  pvp-enabled: false
+  participants:
+  - f4783e01-13b7-3e9d-90ce-cb920131a5ac
+  - 70205736-c878-3718-aff4-a6a9573b5017
+  alive:
+    f4783e01-13b7-3e9d-90ce-cb920131a5ac: true
+    70205736-c878-3718-aff4-a6a9573b5017: true
+
+custom-items:
+  immortality-totem:
+    material: TOTEM_OF_UNDYING # Можно изменить на любой другой материал
+    custom-model-data: 1 # Уникальное значение для вашего тотема
+    display-name: §dТотем Бессмертия
+    lore:
+    - §7Используй, чтобы получить сердечко!
+    - §7Не активируется при смерти, если держишь в руке.
+
+# Настройки барьера
+barrier:
+  initial-radius: 1000 # Начальный радиус барьера
+  final-radius: 50 # Конечный радиус барьера 

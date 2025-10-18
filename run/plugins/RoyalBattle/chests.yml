@@ -1,0 +1,7 @@
+chests:
+  world,112,64,101:
+    fill-percentage: 100
+  world,114,64,91:
+    fill-percentage: 100
+  world,109,64,95:
+    min-rarity: 1
